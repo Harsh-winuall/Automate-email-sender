@@ -4,8 +4,8 @@ import "../globals.css";
 import { Sidebar } from "@/components/sidebar";
 import Header from "@/components/header";
 import { getServerSession } from "next-auth";
-import { authOptions } from "../api/auth/[...nextauth]/route";
 import { redirect } from "next/navigation";
+import { authOptions } from "@/lib/authOptions";
 
 // const inter = Inter({ subsets: ["latin"] });
 

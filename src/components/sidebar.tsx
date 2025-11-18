@@ -12,6 +12,7 @@ import {
 } from "react-icons/io5";
 import { FaAngleLeft, FaAngleRight } from "react-icons/fa6";
 import { MdOutlineEmail } from "react-icons/md";
+import { RiContactsLine } from "react-icons/ri";
 
 import { useState } from "react";
 
@@ -40,6 +41,11 @@ const navItems1 = [
     name: "Schedule",
     href: "/calendar",
     icon: FiCalendar,
+  },
+  {
+    name: "Contacts",
+    href: "/contacts",
+    icon: RiContactsLine,
   },
   
 ];
