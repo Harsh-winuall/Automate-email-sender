@@ -3,7 +3,7 @@ import { NextResponse } from "next/server";
 import { getAgendaInstance } from "@/lib/agenda";
 import dbConnect from "@/lib/db";
 import { getServerSession } from "next-auth";
-import { authOptions } from "../../auth/[...nextauth]/route";
+import { authOptions } from '@/lib/authOptions';
 
 export async function POST(request: Request) {
   const session = await getServerSession(authOptions);

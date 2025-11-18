@@ -2,8 +2,8 @@ import { NextResponse } from 'next/server';
 import { EmailTemplate } from '@/models/EmailTemplate';
 import dbConnect from '@/lib/db';
 import { getServerSession } from 'next-auth';
-import { authOptions } from '../../auth/[...nextauth]/route';
 import mongoose from 'mongoose';
+import { authOptions } from '@/lib/authOptions';
 
 export async function GET(request: Request, { params }: { params: { id: string } }) {
 

@@ -3,7 +3,7 @@ import { redirect } from 'next/navigation';
 import React from 'react'
 import LandingPage from './_components/landing-page';
 import { getServerSession } from 'next-auth';
-import { authOptions } from './api/auth/[...nextauth]/route';
+import { authOptions } from '@/lib/authOptions';
 
 const HomePage = async () => {
   const session = await getServerSession(authOptions);

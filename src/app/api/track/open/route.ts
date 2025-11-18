@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server';
 import dbConnect from '@/lib/db';
 import EmailOpen from '@/models/EmailOpen';
 import { getServerSession } from 'next-auth';
-import { authOptions } from '../../auth/[...nextauth]/route';
+import { authOptions } from '@/lib/authOptions';
 import mongoose from 'mongoose';
 import { SentEmail } from '@/models/SentEmail';
 

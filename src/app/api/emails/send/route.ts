@@ -5,7 +5,7 @@ import { sendEmail } from '@/lib/email';
 import dbConnect from '@/lib/db';
 import mongoose from 'mongoose';
 import { getServerSession } from 'next-auth';
-import { authOptions } from '../../auth/[...nextauth]/route';
+import { authOptions } from '@/lib/authOptions';
 import { EmailCredential } from '@/models/EmailCredential';
 import { decrypt } from '@/lib/encryption';
 
